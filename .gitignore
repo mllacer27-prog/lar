@@ -1,0 +1,33 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*.jks
+*.keystore
+credentials.json
+google-services.json
+GoogleService-Info.plist
+wrangler.toml
+!wrangler.toml.example
+
+# Dependencias y compilaciones
+node_modules/
+dist/
+dist-demo/
+.expo/
+web-build/
+android/
+ios/
+*.apk
+*.aab
+
+# Copias, registros y restos
+*.log
+*.bak
+backups/
+*.zip
+.DS_Store
+Thumbs.db

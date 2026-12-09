@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Lar",
+    "slug": "luces-nfc",
+    "version": "0.1.0",
+    "scheme": [
+      "lar",
+      "lucesnfc"
+    ],
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.example.lar",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.lar",
+      "permissions": [
+        "android.permission.NFC"
+      ],
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png",
+        "backgroundColor": "#7A44C4",
+        "backgroundImage": "./assets/adaptive-background.png"
+      },
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "react-native-nfc-manager",
+        {
+          "nfcPermission": "Lar necesita el NFC para grabar tus pegatinas.",
+          "includeNdefEntitlement": true
+        }
+      ],
+      "./plugins/withNfcIntent"
+    ],
+    "owner": "TU-CUENTA-EXPO",
+    "extra": {
+      "eas": {
+        "projectId": "TU-PROJECT-ID-DE-EAS"
+      }
+    },
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7A44C4"
+    }
+  }
+}

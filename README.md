@@ -1,5 +1,7 @@
 # Lar · el panel de la casa
 
+**Demo en vivo:** https://lar-demo.pages.dev (datos de ejemplo, no se conecta a ningún servidor)
+
 Lar es una app para toda la familia que reúne en un solo sitio lo que hace falta para llevar una casa: el tiempo, el termostato, las luces, las tareas de los peques, la agenda, la compra y las comidas, el cole, las pegatinas NFC y una sección privada de economía para los adultos.
 
 Funciona en **Android** (app), en **iPad y navegador** (versión web instalable) y como **marco de pared** en una tableta fija. Está en español, inglés y francés, con cuatro temas visuales (industrial, hogar alegre, pro y lectura fácil, pensado también para dislexia).

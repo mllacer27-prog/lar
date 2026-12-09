@@ -1,0 +1,12 @@
+name = "luces-nfc"
+main = "index.mjs"
+compatibility_date = "2025-09-01"
+workers_dev = true
+keep_vars = true
+
+[[kv_namespaces]]
+binding = "TASKS"
+id = "TU-ID-DE-KV"
+
+[triggers]
+crons = ["*/10 15,16 * * 2", "*/10 20,21 * * *"]
